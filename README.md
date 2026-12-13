@@ -12,6 +12,31 @@
 
 Wake to any song, a radio station, your own music or a built-in tone. Daybreak checks your phone will really ring, fades in gently, and shows a morning card with the weather and your day.
 
+### Waking up
+
+- **Any song, saved ahead:** The song the next alarm needs is saved on the phone beforehand, so it plays even without internet.
+- **Radio:** UK stations first, the world by search, with favourites and recents.
+- **Gentle wake:** Fades up over a time you choose, with a sunrise on the screen.
+- **A backup tone:** If the chosen sound is not playing after 15 seconds, a built-in tone takes over.
+
+### Getting up
+
+- **Wake-up tasks:** Sums, shaking, steps or scanning a barcode before it will stop. Off unless you set one.
+- **Repeat until I'm up:** On any alarm, as well as alarm groups.
+- **Are you up?:** An optional check a few minutes later. Ignore it and the alarm rings again.
+- **Morning card:** The weather and your day on screen after a morning alarm, read out if you like.
+
+### Days off
+
+- **Skip the next ring:** Always asks first, so a slip cannot cost an alarm.
+- **Holidays and bank holidays:** Add your holiday dates, and skip UK bank holidays, chosen per alarm.
+
+### Clock extras
+
+- **World clock:** Cities with the time difference and weather, and a converter.
+- **Timers and stopwatch:** Several named timers, and a stopwatch with laps.
+- **Bedtime:** A reminder, falling asleep to the radio or rain, and a dim night clock.
+
 > **Please read before you download:** Some uses of Daybreak can break the law. [What the law says](https://torusapps.com/law/#daybreak).
 
 ## Download the Daybreak APK
